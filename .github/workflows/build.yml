@@ -9,4 +9,4 @@ jobs:
     runs-on: windows-2025-vs2026
     steps:
       - run: |-
-          gdr | fl *
+          gcim win32_volume | fl Name,FileSystem,Capacity,FreeSpace
