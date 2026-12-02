@@ -1,0 +1,12 @@
+name: build
+on:
+ push:
+   branches: main
+
+jobs:
+  build:
+    name: Build
+    runs-on: windows-2025-vs2026
+    steps:
+      - run: |-
+          gdr | fl *
